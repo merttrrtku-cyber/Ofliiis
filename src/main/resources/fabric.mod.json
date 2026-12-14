@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "oflisentil",
+	"version": "${version}",
+	"name": "OfliSentil",
+	"description": "Offline hesaplar icin arkadas listesi, mesajlasma, skin ve fotograf paylasimi.",
+	"authors": [
+		"OfliSentil"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/oflisentil/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.oflisentil.Oflisentil"
+		],
+		"client": [
+			"com.oflisentil.client.OflisentilClient"
+		]
+	},
+	"mixins": [
+		"oflisentil.mixins.json",
+		{
+			"config": "oflisentil.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

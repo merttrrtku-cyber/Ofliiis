@@ -1,0 +1,14 @@
+{
+  "name": "oflisentil-server",
+  "version": "0.1.0",
+  "description": "OfliSentil arka uc sunucusu: hesap (ID + token) sistemi",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "CC0-1.0",
+  "private": true
+}
